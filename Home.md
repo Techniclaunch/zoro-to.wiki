@@ -9,7 +9,7 @@ Welcome to the zoro-to wiki!
 ⭐ [M4uFree](https://ww2.m4ufree.com/) - Movies / TV / Anime / 1080p / [Mirrors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_m4ufree_clones)
 ⭐ [SFlix](https://sflix.to/) - Movies / TV / Anime / 1080p / [Mirrors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_sflix_clones)
 ⭐ [UpMovies](https://upmovies.to/) - Movies / TV / Anime / 1080p / Use Adblock
-⭐ [The Movie Archive]([https://zorotoo.com/](https://zorotoo.com/)), [2](https://tma.lol/) - Movies / TV / 4K / 1080p
+⭐ [The Movie Archive]([zoto to](https://zorotoo.com/)), [2](https://tma.lol/) - Movies / TV / 4K / 1080p
 
 ⭐ [Binged](https://binged.live/), [2](https://binged.in/), [3](https://binge.lol/) - Movies / TV / Anime / 1080p
 ⭐ [KipFlix](https://kipflix.vercel.app/) - Movies / TV / Anime / 1080p / [Discord](https://discord.gg/vNaRPZc75q)
